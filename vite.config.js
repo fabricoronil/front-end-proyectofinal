@@ -3,5 +3,5 @@ import react from '@vitejs/plugin-react'
 
 export default defineConfig({
   plugins: [react()],
-  base: '/tp-final-react-Fabricio-Coronil/'
+  base: '/front-end-proyectofinal/'
 })

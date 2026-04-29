@@ -9,7 +9,7 @@ import './index.css';
 createRoot(document.getElementById('root')).render(
   <StrictMode>
     <Provider store={store}>
-      <BrowserRouter basename="/tp-final-react-Fabricio-Coronil/">
+      <BrowserRouter basename="/front-end-proyectofinal/">
         <App />
       </BrowserRouter>
     </Provider>
